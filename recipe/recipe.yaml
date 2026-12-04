@@ -34,6 +34,7 @@ requirements:
     - numpy
     - netcdf4
     - scipy
+    - solvax >=0.37.0
 
 tests:
   - python:
