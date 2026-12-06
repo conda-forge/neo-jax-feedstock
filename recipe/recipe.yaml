@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.3.0"
+  version: "1.3.1"
   python_min: "3.10"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/n/neo-jax/neo_jax-${{ version }}.tar.gz
-  sha256: 174d743201ddec3d1807be0f1e92ad7e2859f40d5311ee86a4400ed42f799cc2
+  sha256: 1d79b7ffa2d8a8f88711cb0910ec03cebd069ecfdbed19fff05222196a532acd
 
 build:
   number: 0
